@@ -4,6 +4,12 @@ RTS Clicker is a real-time strategy game on an isometric hex map. Players manage
 
 **[Play RTS Clicker in your browser](https://rtsclicker.lordjordon.ru/web/)**
 
+## My contribution
+
+- **Client.** I built the entire Android and web client in Kotlin and Compose Multiplatform, including the game screens, map rendering, and multiplayer session UI.
+- **Art coordination.** I coordinated the production of game assets with the artist.
+- **Server and game engine.** I was an active contributor to the backend and refactored its original architecture to separate the API from the game engine. The API translates incoming player requests into game commands. The tick-based engine applies the rules and advances the game state independently of the network layer.
+
 ## Engineering
 
 - **Android and web client.** Kotlin and Compose Multiplatform share the game screens, map rendering, and session UI across both targets.
